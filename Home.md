@@ -27,4 +27,4 @@ This format is our personalized format, it is ascii, [PGN DATA].
 ##The Way Forward##
 
 Phase 1: RC Boat on the water, Airmar sensor data capture Complete! Aug 20, 2015
-Phase 2: RC Boat via laptop, Airmar sensor decoding
+Phase 2: RC Boat via laptop, Airmar sensor decoding Complete! Oct 19, 2015
